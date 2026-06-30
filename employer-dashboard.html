@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employer Dashboard - CareerConnect</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CareerConnect - Employer Dashboard</h1>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="jobs.html">Jobs</a> |
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Welcome -->
+    <section>
+        <h2>Welcome, Employer!</h2>
+        <p>Manage your job postings and recruit talented candidates.</p>
+    </section>
+
+    <hr>
+
+    <!-- Post a Job -->
+    <section>
+        <h2>Post a New Job</h2>
+
+       <form name="jobForm" action="JobServlet" method="post" onsubmit="return validateJob()">
+            <label>Job Title</label><br>
+            <input type="text" name="jobTitle" required><br><br>
+
+            <label>Company Name</label><br>
+            <input type="text" name="companyName" required><br><br>
+
+            <label>Location</label><br>
+            <input type="text" name="location" required><br><br>
+
+            <label>Experience Required</label><br>
+            <input type="text" name="experience" required><br><br>
+
+            <label>Salary</label><br>
+            <input type="text" name="salary" required><br><br>
+
+            <label>Job Description</label><br>
+            <textarea name="description" rows="5" cols="40" required></textarea>
+            <br><br>
+
+            <input type="submit" value="Post Job">
+            <input type="reset" value="Clear">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Posted Jobs -->
+    <section>
+        <h2>Your Posted Jobs</h2>
+
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Job Title</th>
+                <th>Location</th>
+                <th>Salary</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Java Developer</td>
+                <td>Hyderabad</td>
+                <td>₹6 - ₹10 LPA</td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>Frontend Developer</td>
+                <td>Bengaluru</td>
+                <td>₹5 - ₹8 LPA</td>
+                <td>Open</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 CareerConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

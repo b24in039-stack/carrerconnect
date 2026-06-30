@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Job - CareerConnect</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CareerConnect</h1>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="jobs.html">Jobs</a> |
+            <a href="login.html">Login</a> |
+            <a href="register.html">Register</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Job Application Form -->
+    <section>
+
+        <h2>Job Application Form</h2>
+
+        <form name=""applyForm" onsubmit="return validateApply()">
+
+            <label>Full Name</label><br>
+            <input type="text" name="fullname" placeholder="Enter your full name" required>
+            <br><br>
+
+            <label>Email Address</label><br>
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Mobile Number</label><br>
+            <input type="tel" name="mobile" placeholder="Enter your mobile number" required>
+            <br><br>
+
+            <label>Job Title</label><br>
+            <input type="text" name="jobtitle" placeholder="Enter job title" required>
+            <br><br>
+
+            <label>Experience</label><br>
+            <input type="text" name="experience" placeholder="e.g. Fresher / 2 Years">
+            <br><br>
+
+            <label>Upload Resume</label><br>
+            <input type="file" name="resume" required>
+            <br><br>
+
+            <label>Cover Letter</label><br>
+            <textarea name="coverletter" rows="5" cols="40"
+                placeholder="Write a short cover letter"></textarea>
+            <br><br>
+
+            <input type="submit" value="Submit Application">
+            <input type="reset" value="Clear Form">
+
+        </form>
+
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 CareerConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
